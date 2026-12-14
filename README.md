@@ -11,7 +11,7 @@
 [![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?type=docker&image=ghcr.io%2Fjahanzeb-git%2Fcodepilot-workspace%3Alatest&ports=8080%3Bhttp)
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Jahanzeb-git/codepilot)
 
-<video src="https://github.com/user-attachments/assets/ccbe27b1-22ab-4f54-b212-90719251c771" controls width="100%"></video>
+<video src="https://www.loom.com/share/4a6bfb64f085404d86ca059466deff32" controls width="100%"></video>
 
 **Embeddable Autonomous Agent (EAA)** • **Code-as-Interface Runtime** • **Terminal Multiplexer** • **MIT Licensed**
 
